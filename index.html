@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Little Dudu's Pastry - Cakes, cheesecakes and sweet treats.">
+    <title>Little Dudu's Pastry</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="announcement">
+        A LITTLE SWEETNESS MAKES EVERY DAY BETTER ✦ BAKED WITH CARE
+    </div>
+
+    <header class="header">
+        <a href="#home" class="brand">
+            <span class="logo">L<span>D</span></span>
+            <span>Little Dudu's <small>PASTRY</small></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="mainNav">
+            <a href="#home">Home</a>
+            <a href="#story">Our Story</a>
+            <a href="#menu">The Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="cart-button" id="openCart">
+            Bag <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-text">
+                <p class="eyebrow">A SMALL BAKERY WITH A BIG HEART</p>
+
+                <h1>Sweet moments,<br>
+                    <em>one slice</em> at a time.
+                </h1>
+
+                <p class="description">
+                    Thoughtfully made cakes, creamy cheesecakes,
+                    and little treats for life's sweetest celebrations.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="button dark-button">
+                        Explore Our Menu ↗
+                    </a>
+                    <a href="#story" class="text-link">Our Story</a>
+                </div>
+
+                <p class="hero-note">✳ Made with love. Served with joy.</p>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1100&q=85"
+                    alt="Beautiful celebration cake">
+                <div class="sticker">
+                    <span>BAKED</span>
+                    <strong>fresh</strong>
+                    <span>EVERY DAY</span>
+                </div>
+                <div class="image-caption">
+                    A little indulgence<br>goes a long way.
+                </div>
+            </div>
+        </section>
+
+        <!-- CATEGORY STRIP -->
+        <section class="category-strip">
+            <span>CAKES</span> ✳
+            <span>CHEESECAKES</span> ✳
+            <span>PASTRIES</span> ✳
+            <span>SWEET MEMORIES</span>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="story section" id="story">
+            <div class="story-image">
+                <img
+                    src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=85"
+                    alt="Beautiful dessert with berries">
+            </div>
+
+            <div class="story-text">
+                <p class="eyebrow">A NOTE FROM OUR KITCHEN</p>
+
+                <h2>Made for the<br>
+                    <em>sweetest</em> parts<br>
+                    of life.
+                </h2>
+
+                <p>
+                    At Little Dudu's Pastry, we believe the best memories
+                    are often made around something sweet.
+                </p>
+
+                <p>
+                    Our little pastry corner is inspired by simple joys:
+                    sharing a cake, celebrating a milestone, or treating
+                    yourself just because.
+                </p>
+
+                <p>
+                    From rich, velvety layers to creamy cheesecakes,
+                    every treat is presented with care and extra love.
+                </p>
+
+                <a href="#menu" class="text-link">
+                    Find your new favorite →
+                </a>
+            </div>
+        </section>
+
+        <!-- MENU SECTION -->
+        <section class="menu-section section" id="menu">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p>
+                    <h2>The pastry <em>counter.</em></h2>
+                </div>
+                <p class="side-note">
+                    Choose a favorite, or<br>
+                    make room for one more.
+                </p>
+            </div>
+
+            <div class="menu-toolbar">
+                <div class="filters" id="filterList">
+                    <button class="filter-button active" data-category="all">
+                        All Treats
+                    </button>
+                    <button class="filter-button" data-category="cakes">
+                        Cakes
+                    </button>
+                    <button class="filter-button" data-category="cheesecakes">
+                        Cheesecakes
+                    </button>
+                    <button class="filter-button" data-category="pastries">
+                        Pastries
+                    </button>
+                </div>
+
+                <span id="menuCount">6 lovely treats</span>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <!-- QUOTE SECTION -->
+        <section class="quote-section">
+            <span>✳</span>
+            <h2>
+                "There is always room<br>
+                for a little <em>sweetness.</em>"
+            </h2>
+            <p>A LITTLE DUDU'S REMINDER</p>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section class="gallery section" id="gallery">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FRESH FROM OUR IMAGINATION</p>
+                    <h2>Sweet little <em>details.</em></h2>
+                </div>
+                <p class="side-note">
+                    A peek at the treats<br>
+                    that make us smile.
+                </p>
+            </div>
+
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=85" alt="Strawberry cake">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=800&q=85" alt="Cheesecake">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=85" alt="Chocolate cake">
+                <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=800&q=85" alt="Cupcakes">
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section" id="contact">
+            <div>
+                <p class="eyebrow">SOMETHING TO CELEBRATE?</p>
+                <h2>Let's make your<br>
+                    day a little <em>sweeter.</em>
+                </h2>
+                <p>
+                    Build your treat bag and prepare an order inquiry.
+                    We'd love to be part of your special moments.
+                </p>
+            </div>
+
+            <a href="#menu" class="button cream-button">
+                Choose Your Treats ↗
+            </a>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-main">
+            <a href="#home" class="brand">
+                <span class="logo">L<span>D</span></span>
+                <span>Little Dudu's <small>PASTRY</small></span>
+            </a>
+
+            <p>Every slice tells a sweet story.</p>
+            <a href="#home">Back to Top ↑</a>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Little Dudu's Pastry</span>
+            <span>Made with sweetness ♡</span>
+            <span>Student Website Project</span>
+        </div>
+    </footer>
+
+    <!-- SHOPPING CART -->
+    <div class="overlay" id="cartOverlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <div>
+                <p class="eyebrow">YOUR LITTLE COLLECTION</p>
+                <h2>Your Treat Bag</h2>
+            </div>
+            <button class="close-button" id="closeCart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <strong id="cartTotal">₱0.00</strong>
+            </div>
+
+            <p>
+                Sample prices for this student website project.
+            </p>
+
+            <button class="button dark-button checkout-button" id="checkoutButton">
+                Continue to Order →
+            </button>
+        </div>
+    </aside>
+
+    <!-- ORDER FORM -->
+    <div class="modal-backdrop" id="orderModal">
+        <div class="order-modal">
+            <button class="close-button modal-close" id="closeOrder">×</button>
+
+            <p class="eyebrow">ONE LAST LITTLE THING</p>
+            <h2>Your Order <em>Inquiry.</em></h2>
+            <p class="modal-description">
+                Complete the details to prepare your sample order summary.
+            </p>
+
+            <form id="orderForm">
+                <label for="customerName">Your Name</label>
+                <input type="text" id="customerName" required maxlength="70">
+
+                <label for="customerContact">Email or Contact Number</label>
+                <input type="text" id="customerContact" required maxlength="100">
+
+                <label for="pickupDate">Preferred Pickup Date</label>
+                <input type="date" id="pickupDate" required>
+
+                <label for="orderNotes">Additional Notes (Optional)</label>
+                <textarea id="orderNotes" rows="3"></textarea>
+
+                <button type="submit" class="button dark-button submit-button">
+                    Prepare Order Summary →
+                </button>
+            </form>
+
+            <div class="order-result" id="orderResult"></div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+</body>
+</html>
